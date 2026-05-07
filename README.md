@@ -1,4 +1,5 @@
 # AI Starter Kit
+# OMAR
 
 A **minimal** code base for creating AI apps to do Question Answering (QA) over PDF documents, completely **locally**.
 
